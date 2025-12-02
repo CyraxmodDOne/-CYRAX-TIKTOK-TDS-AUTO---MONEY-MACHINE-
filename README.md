@@ -12,7 +12,6 @@ Automatic withdrawal system (Auto Withdraw Coin) 🏦
 
 Clean interface, easy to see 👀
 
-🖥️ Download Code: (Upload file tiktok_vip_locked.py to Group)
 
 ⚙️ Run method:
 
