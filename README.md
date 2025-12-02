@@ -26,7 +26,9 @@ python tiktok_vip_locked.py
 
 https://t.me/LKhufraToolSMM
 
-🎁 Channel Tool VIP: https://t.me/+p3i7t68Enb4yOTNl
+🎁 Channel Tool VIP:
+
+https://t.me/+p3i7t68Enb4yOTNl
 
 🤖 Bot Free
 
