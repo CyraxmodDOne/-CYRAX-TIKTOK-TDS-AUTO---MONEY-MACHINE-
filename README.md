@@ -18,7 +18,7 @@ Clean interface, easy to see 👀
 
 Bash
 
-python tiktok_vip_locked.py
+python Tds_vip.py
 ⚠️ This tool is only for VIP members! 💬 Chat to Admin to register: @OptionsPremium01
 
 
